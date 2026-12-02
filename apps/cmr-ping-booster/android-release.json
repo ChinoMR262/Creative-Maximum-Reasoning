@@ -3,8 +3,8 @@
   "versionName": "1.0.0 Beta",
   "releaseLabel": "1.0.0 Beta (14)",
   "artifactName": "CMR_Ping_Booster_v1.0.0_Beta(14)_Release.aab",
-  "sha256": "001B4D2F4335725A46943A96BB30F11C3AFDAED7116D77DE3806B8EF86091927",
+  "sha256": "26567B22F6852A6C6C2DCB64C6EE99F9B15BDD2390E1336ED92D4446CA894288",
   "minAndroidVersion": "Android 7.0 (API 24)",
   "targetAndroidVersion": "Android 17 (API 37)",
-  "releaseDate": "2026-12-01"
+  "releaseDate": "2026-12-02"
 }
