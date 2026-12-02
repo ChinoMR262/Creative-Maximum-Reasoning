@@ -126,7 +126,7 @@
                 </div>
                 <div class="btn-content">
                   <span class="btn-title">Android details and privacy</span>
-                  <span class="btn-sub" id="android-version-badge">v1.0.0 (10) · Android 7.0 or higher</span>
+                  <span class="btn-sub" id="android-version-badge">v1.0.0 Beta (14) · Android 7.0 or higher</span>
                 </div>
               </a>
 
@@ -196,9 +196,9 @@
 
           <div class="spec-row">
             <span class="spec-code">MOD-03</span>
-            <div class="spec-name">Low-latency Wi-Fi request</div>
+            <div class="spec-name">Wi-Fi and session response tuning</div>
             <div class="spec-desc">
-              Requests Android's low-latency Wi-Fi mode while the session is active. Android and the device maker determine its actual effect.
+              Requests Android's low-latency Wi-Fi mode while the session is active. With optional CMR-ADB, it can also apply official Wi-Fi low-latency/high-performance modes and reversible touch responsiveness adjustments (such as a 150 ms long-press cap) restored on stop. Android and the device maker determine its actual effect.
             </div>
             <div class="spec-status">Android API</div>
           </div>
@@ -207,7 +207,7 @@
             <span class="spec-code">MOD-04</span>
             <div class="spec-name">VpnService Loopback Tunnel</div>
             <div class="spec-desc">
-              Strict Android <code>VpnService</code> binding to local address <code>10.254.1.2</code>, configured exclusively for local UDP/DNS resolution without operating external proxy servers.
+              Strict Android <code>VpnService</code> binding to local address <code>10.254.1.2</code>, configured exclusively for local UDP/DNS resolution without operating external proxy servers. When the optional filter is active, browsers also use local DNS filtering while non-DNS web and game traffic keeps Android's normal route.
             </div>
             <div class="spec-status">Local Loopback</div>
           </div>
@@ -216,7 +216,7 @@
             <span class="spec-code">MOD-05</span>
             <div class="spec-name">Stop and restore</div>
             <div class="spec-desc">
-              Stopping the session closes the local VPN interface, releases acquired Wi-Fi locks, and attempts to restore settings changed by the optional CMR-ADB profile. Connecting does not change permissions or settings: each profile starts only after an explicit user action.
+              Stopping the session from the switch, full app exit, or notification closes the local VPN interface, releases acquired Wi-Fi locks, clears session telemetry, and restores temporary CMR-ADB profile adjustments. Connecting does not change permissions or settings: each profile starts only after an explicit user action.
             </div>
             <div class="spec-status">Verifiable stop</div>
           </div>

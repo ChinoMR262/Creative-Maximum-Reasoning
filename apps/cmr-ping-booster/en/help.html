@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
@@ -14,9 +14,9 @@
     <p><a href="./index.html">CMR Ping Booster</a> · <a href="../help.html" lang="es">Español</a></p>
     <h1>Help and frequently asked questions</h1>
     <h2>How do I start and stop a session?</h2>
-    <p>When you start, Android shows its native VPN authorization prompt. Stop the session with the main switch or the persistent notification. Stopping closes the local DNS interface and the measurements tied to the session.</p>
-    <h2>Does CMR route game traffic?</h2>
-    <p>No. The local interface processes DNS queries; general game traffic keeps Android's normal route. An app's own DNS-over-HTTPS or Android Private DNS may bypass local DNS processing.</p>
+    <p>When you start, Android shows its native VPN authorization prompt. Stop the session with the main switch, full app exit button, or persistent notification. Stopping closes the local DNS interface, releases Wi-Fi locks, clears session measurements, and restores temporary session settings.</p>
+    <h2>Does CMR route game or web traffic?</h2>
+    <p>No. The local interface processes DNS queries; general game and web traffic keeps Android's normal route. When the optional local filter is enabled, browser DNS queries also pass through the local ad/tracker filter. An app's own DNS-over-HTTPS or Android Private DNS may bypass local DNS processing.</p>
     <h2>Does the radar show my actual match ping?</h2>
     <p>No. The radar and resolver measurements check connectivity to the destinations they display. They may not measure a match server and cannot guarantee a ping value.</p>
     <h2>What if DNS-over-TLS cannot connect?</h2>

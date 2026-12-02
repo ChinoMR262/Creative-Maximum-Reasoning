@@ -126,7 +126,7 @@
                 </div>
                 <div class="btn-content">
                   <span class="btn-title">Detalles de Android y privacidad</span>
-                  <span class="btn-sub" id="android-version-badge">v1.0.0 (10) · Android 7.0 o superior</span>
+                  <span class="btn-sub" id="android-version-badge">v1.0.0 Beta (14) · Android 7.0 o superior</span>
                 </div>
               </a>
 
@@ -196,9 +196,9 @@
 
           <div class="spec-row">
             <span class="spec-code">MOD-03</span>
-            <div class="spec-name">Solicitud Wi-Fi de baja latencia</div>
+            <div class="spec-name">Solicitud Wi-Fi y respuesta de sesión</div>
             <div class="spec-desc">
-              Solicita el modo Wi-Fi de baja latencia mientras la sesión está activa. Android y el fabricante determinan su efecto real.
+              Solicita el modo Wi-Fi de baja latencia mientras la sesión está activa. Con CMR-ADB opcional también puede aplicar modos oficiales Wi-Fi de baja latencia/alto rendimiento y ajustes táctiles reversibles (como umbral de pulsación prolongada hasta 150 ms). Android y el fabricante determinan su efecto real.
             </div>
             <div class="spec-status">API de Android</div>
           </div>
@@ -207,7 +207,7 @@
             <span class="spec-code">MOD-04</span>
             <div class="spec-name">Túnel Loopback VpnService</div>
             <div class="spec-desc">
-              Implementación estricta de la API nativa <code>VpnService</code> de Android en <code>10.254.1.2</code>, configurada únicamente para capturar paquetes UDP/DNS locales. No opera proxy comercial ni almacena tráfico externo.
+              Implementación estricta de la API nativa <code>VpnService</code> de Android en <code>10.254.1.2</code>, configurada únicamente para capturar paquetes UDP/DNS locales. Con el filtro opcional activo también filtra consultas DNS de navegadores sin redirigir el tráfico web o de juego no DNS.
             </div>
             <div class="spec-status">Local Loopback</div>
           </div>
@@ -216,7 +216,7 @@
             <span class="spec-code">MOD-05</span>
             <div class="spec-name">Cierre y reversión</div>
             <div class="spec-desc">
-              Al detener la sesión, el servicio cierra la interfaz VPN local, libera los bloqueos Wi-Fi e intenta revertir los ajustes del perfil opcional CMR-ADB. Conectarse no cambia permisos ni ajustes: cada perfil se inicia sólo con una acción explícita de la persona usuaria.
+              Al detener la sesión desde la app, el cierre completo o la notificación, el servicio cierra la interfaz VPN local, libera los bloqueos Wi-Fi, limpia la telemetría de sesión y revierte los ajustes temporales de CMR-ADB. Conectarse no cambia permisos ni ajustes: cada perfil se inicia sólo con una acción explícita de la persona usuaria.
             </div>
             <div class="spec-status">Cierre verificable</div>
           </div>
