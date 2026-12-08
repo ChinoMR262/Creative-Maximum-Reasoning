@@ -18,18 +18,18 @@ Creative Maximum Reasoning (CMR) es un proyecto independiente de software y crea
 
 ## Estado de CMR Writer Lite
 
-- Próxima compilación preparada: `1.0.0 (20)`.
-- Canal: prueba cerrada de Google Play; la disponibilidad efectiva de cada
-  compilación debe confirmarse en Play Console y no se infiere desde este
-  repositorio.
-- Producción: inactiva; la publicación cerrada no es un lanzamiento público.
+- Versión actual preparada para Google Play: `1.0.0 (26)`.
+- Canal: lanzamiento comercial / publicación en Google Play; la disponibilidad efectiva
+  en cada país y pista depende del estado en Google Play Console.
 - Las tarjetas genéricas y sus datos de demostración fueron retirados. La
   portada enlaza directamente a las fichas oficiales de Google Play.
 - La privacidad pública contempla descripciones de proyectos, contenido de las
-  copias `.cmr`, imágenes, detección local de géneros, continuidad y los flujos
-  reales de guardar, compartir e importar.
+  copias `.cmr`, imágenes propias (incluyendo fondo personalizado de espacio),
+  detección local de géneros, continuidad, publicidad AdMob/UMP y las compras
+  nativas de Google Play Billing (`CMR Writer Pro`, `Quitar publicidad`,
+  `Poner tu propio fondo` y `Sello de Mecenas CMR`).
 
-Actualizado: 8 de noviembre de 2026.
+Actualizado: 7 de diciembre de 2026.
 
 ---
 
