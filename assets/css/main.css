@@ -6,7 +6,7 @@
 
 @import url('./tokens.css');
 @import url('./themes.css');
-@import url('./living-rail.css?v=20260928-direct-play-links');
+@import url('./living-rail.css?v=20261217-rail-scripture');
 @import url('./living-frames.css');
 @import url('./accessibility.css');
 
@@ -692,6 +692,32 @@ body.page-writer-lite {
   border-color: var(--border-accent);
   color: var(--text-main);
   background: var(--bg-card-hover);
+}
+
+.scripture-quote {
+  margin-top: 28px;
+  padding: 14px 18px;
+  border-left: 2px solid var(--accent-gold);
+  background: rgba(212, 163, 67, 0.05);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+
+.scripture-text {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--text-main);
+}
+
+.scripture-cite {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--mono);
+  font-style: normal;
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--accent-gold);
 }
 
 /* Estilos de Subpáginas de Aplicaciones */

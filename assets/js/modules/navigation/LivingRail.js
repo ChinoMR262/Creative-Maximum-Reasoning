@@ -5,7 +5,7 @@
  */
 
 import { RailBrand } from './components/RailBrand.js?v=20260924-brand-ecosystem';
-import { RailNavList } from './components/RailNavList.js?v=20260928-direct-play-links';
+import { RailNavList } from './components/RailNavList.js?v=20261217-rail-scripture';
 import { RailScrollSpy } from './components/RailScrollSpy.js?v=20260924-nav-complete';
 import { NavArtifact } from './mobile/NavArtifact.js?v=20260924-nav-complete';
 

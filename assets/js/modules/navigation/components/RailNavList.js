@@ -43,9 +43,9 @@ export class RailNavList {
       <div class="rail-item-wrapper" data-expanded="false">
         <a class="rail-item" href="${prefix}#about" data-target="about" aria-expanded="false">
           <span class="rail-item-content">
-            <span class="rail-item-heading"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.8-4 3.1-6 7-6s6.2 2 7 6"/></svg><strong>Sobre mí</strong></span>
-            <span class="rail-item-detail" aria-hidden="true">Autoría, criterio y forma de trabajo.</span>
-            <span class="rail-item-action">Conocer al autor <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg></span>
+            <span class="rail-item-heading"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 21c.8-4 3.1-6 7-6s6.2 2 7 6"/></svg><strong>Sobre CMR</strong></span>
+            <span class="rail-item-detail" aria-hidden="true">Estudio independiente, narrativa y universo S9U.</span>
+            <span class="rail-item-action">Conocer CMR <svg viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg></span>
           </span>
           <svg class="rail-item-chevron" viewBox="0 0 20 20" aria-hidden="true"><path d="m7 4 6 6-6 6"/></svg>
         </a>

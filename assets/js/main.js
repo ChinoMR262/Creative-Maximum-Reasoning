@@ -4,7 +4,7 @@
  * Directrices: doc/directrices-diseno-identidad-cmr.md & doc/CMR_Web_System_v2_Documentation
  */
 
-import { CMREngine } from './modules/engine/CMREngine.js?v=20260928-direct-play-links';
+import { CMREngine } from './modules/engine/CMREngine.js?v=20261217-rail-scripture';
 
 document.addEventListener('DOMContentLoaded', () => {
   // 1. Inicializar el motor maestro CMR Web System v2
