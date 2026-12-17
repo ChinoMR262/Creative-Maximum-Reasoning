@@ -12,7 +12,12 @@ export class RailScrollSpy {
   }
 
   mount() {
-    this.sections = ['top', 'apps', 'about', 'contact']
+    const railTargets = Array.from(this.rail?.querySelectorAll('.rail-item') || [])
+      .map((item) => item.dataset.target)
+      .filter(Boolean);
+    const targetIds = railTargets.length ? railTargets : ['top', 'apps', 'about', 'contact'];
+
+    this.sections = targetIds
       .map((id) => document.getElementById(id))
       .filter(Boolean);
 

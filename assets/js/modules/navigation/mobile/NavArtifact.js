@@ -21,6 +21,23 @@ export class NavArtifact {
     container.className = 'cmr-nav-artifact';
     const logoUrl = new URL('../../../../images/optimized/cmr-mini-banner-264.webp', import.meta.url).href;
 
+    const isWriterLite = document.body.classList.contains('page-writer-lite')
+      || window.location.pathname.includes('/apps/cmr-writer-lite');
+    const linksMarkup = isWriterLite
+      ? `
+          <a href="#app-overview">CMR Writer Lite</a>
+          <a href="#funciones">Funciones</a>
+          <a href="#legal">Centro Legal</a>
+          <a href="#soporte">Soporte</a>
+          <a href="../../index.html">← Portada CMR</a>
+        `
+      : `
+          <a href="#top">Inicio</a>
+          <a href="#apps">Aplicaciones</a>
+          <a href="#about">Sobre CMR &amp; S9U</a>
+          <a href="#contact">Contacto</a>
+        `;
+
     container.innerHTML = `
       <button class="artifact-trigger" id="artifactTrigger" aria-label="Abrir Navegación CMR" aria-expanded="false" aria-controls="artifactDrawer">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
@@ -36,10 +53,7 @@ export class NavArtifact {
           </button>
         </div>
         <nav class="artifact-drawer-links" aria-label="Enlaces móviles">
-          <a href="#top">Inicio</a>
-          <a href="#apps">Aplicaciones</a>
-          <a href="#about">Sobre mí & S9U</a>
-          <a href="#contact">Contacto</a>
+          ${linksMarkup}
         </nav>
         <div class="artifact-drawer-footer">
           <span class="artifact-platform-label">Aplicaciones Android</span>
