@@ -1,0 +1,26 @@
+@import url('./tokens.css');
+@import url('./living-rail.css?v=20261217-rail-details');
+
+@media (min-width: 960px) {
+  body.ping-rail-ready {
+    padding-left: var(--rail-width);
+  }
+
+  .ping-rail-ready .navbar {
+    display: none;
+  }
+
+  .ping-rail-language {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    color: var(--accent-gold);
+    font-family: var(--font-mono);
+    font-size: 12px;
+  }
+
+  .ping-rail-language a:focus-visible {
+    outline: 2px solid var(--accent-gold);
+    outline-offset: 3px;
+  }
+}
