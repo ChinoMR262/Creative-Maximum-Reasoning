@@ -570,9 +570,9 @@
 
   .rail-item.active,
   .rail-item[aria-current='location'] {
-    align-items: start;
-    min-height: 176px;
-    max-height: 202px;
+    align-items: center;
+    min-height: 210px;
+    max-height: 210px;
     padding: 18px 16px;
     background:
       linear-gradient(120deg, rgba(212, 163, 67, 0.14), rgba(24, 24, 29, 0.97) 48%),
@@ -586,6 +586,11 @@
   .rail-item[aria-current='location']::before {
     opacity: 1;
     transform: scaleY(1);
+  }
+
+  .rail-item .rail-item-detail,
+  .rail-item .rail-item-action {
+    display: none;
   }
 
   .rail-item-heading strong {

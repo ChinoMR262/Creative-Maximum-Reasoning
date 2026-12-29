@@ -6,7 +6,7 @@
 
 @import url('./tokens.css');
 @import url('./themes.css');
-@import url('./living-rail.css?v=20261217-rail-height');
+@import url('./living-rail.css?v=20261217-rail-button');
 @import url('./living-frames.css');
 @import url('./accessibility.css');
 
@@ -501,31 +501,54 @@ body.page-writer-lite {
 .app-link {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  color: var(--text-main);
+  justify-content: center;
+  gap: 12px;
+  min-height: 46px;
+  padding: 0 18px;
+  color: #19140a;
+  background: #d4a343;
+  border: 1px solid #d4a343;
+  border-radius: 5px;
   font-size: 14px;
-  font-weight: 600;
-  transition: color 0.18s ease, gap 0.32s var(--ease-out-expo);
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .app-link svg {
-  width: 14px;
-  height: 14px;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s ease;
 }
 
 .app-link:hover,
 .app-link:focus-visible {
-  gap: 11px;
-  color: var(--accent-gold);
+  color: #19140a;
+  background: #edbc59;
+  box-shadow: 0 3px 14px rgba(212, 163, 67, 0.22);
+}
+
+.app-link:focus-visible {
+  outline: 2px solid var(--accent-gold);
+  outline-offset: 3px;
+}
+
+.app-link:hover svg,
+.app-link:focus-visible svg {
+  transform: translateX(3px);
 }
 
 .app-actions {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  flex-wrap: wrap;
   gap: 12px;
   margin-top: auto;
   padding-top: 14px;
