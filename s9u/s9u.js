@@ -1,4 +1,4 @@
-import { RailScrollSpy } from '../assets/js/modules/navigation/components/RailScrollSpy.js?v=20261217-writer-rail';
+import { RailScrollSpy } from '../assets/js/modules/navigation/components/RailScrollSpy.js?v=rail-scroll-v2';
 
 const rail = document.querySelector('.cmr-rail');
 if (rail) {

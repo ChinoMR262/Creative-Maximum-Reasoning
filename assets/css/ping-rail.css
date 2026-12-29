@@ -1,5 +1,5 @@
 @import url('./tokens.css');
-@import url('./living-rail.css?v=20261217-rail-details');
+@import url('./living-rail.css?v=rail-scroll-v2');
 
 @media (min-width: 960px) {
   body.ping-rail-ready {

@@ -6,7 +6,7 @@
 
 import { RailBrand } from './components/RailBrand.js?v=20260924-brand-ecosystem';
 import { RailNavList } from './components/RailNavList.js?v=20261217-writer-rail';
-import { RailScrollSpy } from './components/RailScrollSpy.js?v=20261217-writer-rail';
+import { RailScrollSpy } from './components/RailScrollSpy.js?v=rail-scroll-v2';
 import { NavArtifact } from './mobile/NavArtifact.js?v=20261217-writer-rail';
 
 export class LivingRail {

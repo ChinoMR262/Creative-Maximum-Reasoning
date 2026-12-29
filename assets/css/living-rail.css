@@ -572,7 +572,9 @@
   .rail-item[aria-current='location'] {
     align-items: start;
     min-height: 148px;
-    max-height: 172px;
+    max-height: 190px;
+    height: auto;
+    align-content: start;
     padding: 17px 16px;
     background:
       linear-gradient(120deg, rgba(212, 163, 67, 0.14), rgba(24, 24, 29, 0.97) 55%),
@@ -610,6 +612,9 @@
   .rail-item.active .rail-item-detail,
   .rail-item[aria-current='location'] .rail-item-detail {
     display: block;
+    max-height: 80px;
+    opacity: 1;
+    transform: none;
     margin-top: 9px;
     font-size: 12px;
     line-height: 1.5;
@@ -618,6 +623,9 @@
   .rail-item.active .rail-item-action,
   .rail-item[aria-current='location'] .rail-item-action {
     display: inline-flex;
+    max-height: 40px;
+    opacity: 1;
+    transform: none;
     align-self: flex-start;
     margin-top: 10px;
     padding: 5px 8px;

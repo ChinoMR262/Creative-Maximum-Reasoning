@@ -1,4 +1,4 @@
-import { RailScrollSpy } from './modules/navigation/components/RailScrollSpy.js?v=20261217-writer-rail';
+import { RailScrollSpy } from './modules/navigation/components/RailScrollSpy.js?v=rail-scroll-v2';
 
 const english = document.documentElement.lang === 'en';
 const sections = english

@@ -1,8 +1,6 @@
 /**
- * Creative Maximum Reasoning (CMR) - Rail Scroll Spy
- * Sincroniza la tarjeta expandida con la seccion dominante del viewport.
+ * Creative Maximum Reasoning — Navegación según la sección visible.
  */
-
 export class RailScrollSpy {
   constructor(railElement) {
     this.rail = railElement;
@@ -12,27 +10,18 @@ export class RailScrollSpy {
   }
 
   mount() {
-    const railTargets = Array.from(this.rail?.querySelectorAll('.rail-item') || [])
-      .map((item) => item.dataset.target)
-      .filter(Boolean);
-    const targetIds = railTargets.length ? railTargets : ['top', 'apps', 'about', 'contact'];
-
-    this.sections = targetIds
-      .map((id) => document.getElementById(id))
+    this.sections = Array.from(this.rail?.querySelectorAll('.rail-item') || [])
+      .map((item) => document.getElementById(item.dataset.target))
       .filter(Boolean);
 
     if (!this.sections.length) return;
 
     window.addEventListener('scroll', this.handleViewportChange, { passive: true });
     window.addEventListener('resize', this.handleViewportChange, { passive: true });
-
-    const hashTarget = decodeURIComponent(window.location.hash.slice(1));
-    const hasHashTarget = this.sections.some((section) => section.id === hashTarget);
-    if (hasHashTarget) {
-      this.setActive(hashTarget);
-    } else {
-      this.updateActiveSection();
-    }
+    window.addEventListener('load', this.handleViewportChange);
+    window.addEventListener('hashchange', this.handleViewportChange);
+    this.updateActiveSection();
+    this.scheduleUpdate();
   }
 
   scheduleUpdate() {
@@ -44,26 +33,33 @@ export class RailScrollSpy {
   }
 
   updateActiveSection() {
-    const activationLine = window.innerHeight * 0.38;
+    if (!this.sections.length) return;
+
+    const viewportHeight = window.innerHeight;
+    const activationLine = Math.min(300, Math.max(100, viewportHeight * 0.38));
+    const pageHeight = document.documentElement.scrollHeight;
+    const atBottom = pageHeight > viewportHeight + 2
+      && window.scrollY + viewportHeight >= pageHeight - 2;
     let activeSection = this.sections[0];
 
-    this.sections.forEach((section) => {
+    for (const section of this.sections) {
       if (section.getBoundingClientRect().top <= activationLine) {
         activeSection = section;
       }
-    });
+    }
 
+    if (atBottom) activeSection = this.sections[this.sections.length - 1];
     this.setActive(activeSection.id);
   }
 
   setActive(targetId) {
     this.rail?.querySelectorAll('.rail-item').forEach((item) => {
-      const matches = item.dataset.target === targetId;
-      item.classList.toggle('active', matches);
-      item.setAttribute('aria-expanded', matches.toString());
-      item.closest('.rail-item-wrapper')?.setAttribute('data-expanded', matches.toString());
-      item.querySelector('.rail-item-detail')?.setAttribute('aria-hidden', (!matches).toString());
-      if (matches) {
+      const active = item.dataset.target === targetId;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-expanded', String(active));
+      item.closest('.rail-item-wrapper')?.setAttribute('data-expanded', String(active));
+      item.querySelector('.rail-item-detail')?.setAttribute('aria-hidden', String(!active));
+      if (active) {
         item.setAttribute('aria-current', 'location');
       } else {
         item.removeAttribute('aria-current');
@@ -74,9 +70,9 @@ export class RailScrollSpy {
   destroy() {
     window.removeEventListener('scroll', this.handleViewportChange);
     window.removeEventListener('resize', this.handleViewportChange);
-    if (this.frameRequest !== null) {
-      window.cancelAnimationFrame(this.frameRequest);
-    }
+    window.removeEventListener('load', this.handleViewportChange);
+    window.removeEventListener('hashchange', this.handleViewportChange);
+    if (this.frameRequest !== null) window.cancelAnimationFrame(this.frameRequest);
     this.frameRequest = null;
     this.sections = [];
   }
